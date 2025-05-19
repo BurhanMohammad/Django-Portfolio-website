@@ -32,6 +32,6 @@ def contact(request):
             subject=subject, 
             message=message
         )
-        return redirect('project')
+        return redirect('home')
     return render(request, 'home.html')
 
