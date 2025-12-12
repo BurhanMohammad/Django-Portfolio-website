@@ -15,7 +15,8 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from home import views
+from . import views
+from .views import contact_view
 
 
 
@@ -28,8 +29,9 @@ admin.site.index_title = "Welocom to Portal"
 
 urlpatterns = [
     path('', views.home, name='home'),
-    path('project', views.project, name='project'),
-    path('#contact', views.contact, name='contact'),
+    path('contact/', contact_view, name='contact')
+    # path('project', views.project, name='project'),
+    # path('#contact', views.contact, name='contact'),
     # path('skills', views.skills, name='skills'),
     # path('contact', views.contact, name='contact'),
 ]
