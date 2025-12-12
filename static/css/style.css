@@ -826,7 +826,9 @@ section {
 .testimonials .swiper-pagination .swiper-pagination-bullet-active {
   background-color: #149ddd;
 }
-
+.text-center{
+   margin-top: 50px;
+}
 /*--------------------------------------------------------------
 # Contact
 --------------------------------------------------------------*/
@@ -904,6 +906,41 @@ section {
   background: #149ddd;
   color: #fff;
 }
+
+
+/* Fullscreen Loader Overlay */
+.loader-overlay {
+    display: none; /* hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Circle Spinner */
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #ddd;
+    border-top-color: #4A90E2;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+/* Animation Keyframes */
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
 
 .contact .php-email-form {
   width: 100%;
